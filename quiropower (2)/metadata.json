@@ -1,0 +1,7 @@
+{
+  "name": "Quiropower",
+  "description": "Sitio web para quiropráctico local en Tocancipá con agendamiento por IA.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
